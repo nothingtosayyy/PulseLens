@@ -1,0 +1,8 @@
+{
+  "name": "PulseLens（舆观）— AI 舆论洞察桌面端",
+  "description": "可自我演进的 AI 舆论洞察桌面端：基于 Astryx UI 与 AG-UI 协议，提供多态题型透视、防剧透立场盲盒、分域白盒认知罗盘与 OpenCLI 契约编译。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
